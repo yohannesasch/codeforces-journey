@@ -6,16 +6,17 @@
 
 | Total Problems | Topics |
 |---|---|
-| 4 | 5 |
+| 5 | 6 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [constructive algorithms](#constructive-algorithms) (1)
-- [greedy](#greedy) (1)
-- [implementation](#implementation) (4)
-- [strings](#strings) (4)
+- [dp](#dp) (1)
+- [greedy](#greedy) (2)
+- [implementation](#implementation) (5)
+- [strings](#strings) (5)
 - [two pointers](#two-pointers) (2)
 
 ---
@@ -26,10 +27,17 @@
 |---|---------|------------|----------|
 | 2182A | [New Year String](https://codeforces.com/contest/2182/problem/A) | 800 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2182/A%20-%20New%20Year%20String/solution.java) |
 
+### dp
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2178B | [Impost or Sus](https://codeforces.com/contest/2178/problem/B) | 900 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2178/B%20-%20Impost%20or%20Sus/solution.java) |
+
 ### greedy
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2178B | [Impost or Sus](https://codeforces.com/contest/2178/problem/B) | 900 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2178/B%20-%20Impost%20or%20Sus/solution.java) |
 | 2182A | [New Year String](https://codeforces.com/contest/2182/problem/A) | 800 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2182/A%20-%20New%20Year%20String/solution.java) |
 
 ### implementation
@@ -38,6 +46,7 @@
 |---|---------|------------|----------|
 | 1840A | [Cipher Shifer](https://codeforces.com/contest/1840/problem/A) | 800 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/1840/A%20-%20Cipher%20Shifer/solution.java) |
 | 1850C | [Word on the Paper](https://codeforces.com/contest/1850/problem/C) | 800 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/1850/C%20-%20Word%20on%20the%20Paper/solution.java) |
+| 2178B | [Impost or Sus](https://codeforces.com/contest/2178/problem/B) | 900 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2178/B%20-%20Impost%20or%20Sus/solution.java) |
 | 2182A | [New Year String](https://codeforces.com/contest/2182/problem/A) | 800 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2182/A%20-%20New%20Year%20String/solution.java) |
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2254/B%20-%20Evanescent/solution.java) |
 
@@ -47,6 +56,7 @@
 |---|---------|------------|----------|
 | 1840A | [Cipher Shifer](https://codeforces.com/contest/1840/problem/A) | 800 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/1840/A%20-%20Cipher%20Shifer/solution.java) |
 | 1850C | [Word on the Paper](https://codeforces.com/contest/1850/problem/C) | 800 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/1850/C%20-%20Word%20on%20the%20Paper/solution.java) |
+| 2178B | [Impost or Sus](https://codeforces.com/contest/2178/problem/B) | 900 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2178/B%20-%20Impost%20or%20Sus/solution.java) |
 | 2182A | [New Year String](https://codeforces.com/contest/2182/problem/A) | 800 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2182/A%20-%20New%20Year%20String/solution.java) |
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2254/B%20-%20Evanescent/solution.java) |
 
