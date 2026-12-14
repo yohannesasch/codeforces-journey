@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 5 | 6 |
+| 6 | 6 |
 
 ---
 
@@ -14,7 +14,7 @@
 
 - [constructive algorithms](#constructive-algorithms) (1)
 - [dp](#dp) (1)
-- [greedy](#greedy) (2)
+- [greedy](#greedy) (3)
 - [implementation](#implementation) (5)
 - [strings](#strings) (5)
 - [two pointers](#two-pointers) (2)
@@ -39,6 +39,7 @@
 |---|---------|------------|----------|
 | 2178B | [Impost or Sus](https://codeforces.com/contest/2178/problem/B) | 900 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2178/B%20-%20Impost%20or%20Sus/solution.java) |
 | 2182A | [New Year String](https://codeforces.com/contest/2182/problem/A) | 800 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2182/A%20-%20New%20Year%20String/solution.java) |
+| 2185B | [Prefix Max](https://codeforces.com/contest/2185/problem/B) | 800 | [Java 21](https://github.com/yohannesasch/codeforces-journey/blob/HEAD/2185/B%20-%20Prefix%20Max/solution.java) |
 
 ### implementation
 
